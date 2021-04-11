@@ -1,4 +1,8 @@
-I'm just trying to get Motorola/Freescale's "CPU32" instructions implemented in Sleigh so that we can reverse engineer General Motors P01 and P59 Powertrain Control Modules... so that we can more easily hack new features into them.
+The changes in this branch are now in a pull request, awaiting consideration by the NSA's Ghidra team:
+
+https://github.com/NationalSecurityAgency/ghidra/pull/2617
+
+The goal here is to get Motorola/Freescale's "CPU32" instructions implemented in Sleigh so that we can reverse engineer General Motors P01 and P59 Powertrain Control Modules... so that we can more easily hack new features into them.
 
 Sleigh development is much easier with Eclipse and the SleighDevTools plugin (which is included in the Ghidra distribution).
 
